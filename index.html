@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Выживалка сверху</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui"></div>
+
+  <div id="shop">
+    Магазин (монеты тратятся сразу):
+    <span>[1] Скорость +0.2 (20)</span>
+    <span>[2] Атака +2 (20)</span>
+    <span>[3] Здоровье +20 (20)</span>
+    <span>[4] Броня +1 (40)</span>
+    <span>[5] Дальность +20 (40)</span>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <!-- Мобильный интерфейс -->
+  <div id="mobile-ui">
+    <!-- Левый джойстик -->
+    <div id="left-joystick" class="joystick">
+      <div class="stick"></div>
+    </div>
+
+    <!-- Правый джойстик -->
+    <div id="right-joystick" class="joystick">
+      <div class="stick"></div>
+    </div>
+
+    <!-- Кнопка БОМБА -->
+    <button id="btn-bomb" class="circle-btn bomb-btn">💣</button>
+
+    <!-- Кнопка ЩИТ -->
+    <button id="btn-shield" class="circle-btn shield-btn">🛡</button>
+
+    <!-- Кнопка AUTO -->
+    <button id="btn-auto" class="circle-btn auto-btn">AUTO</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
